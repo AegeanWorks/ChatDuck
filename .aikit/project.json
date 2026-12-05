@@ -31,5 +31,11 @@
   "ui_checked_at": "2026-11-02",
   "ui_source": "detected",
   "topics_source": "manual",
-  "topics_reviewed_at": "2026-11-01"
+  "topics_reviewed_at": "2026-11-01",
+  "archived": true,
+  "archived_at": "2026-11-14",
+  "archive_reason": "Reforge delivered and audited; kept online under its own repo, no further active development",
+  "archive_repo": "AegeanWorks/ChatDuck",
+  "archive_description": "[ARCHIVED] A fast, local-first web chat UI for any OpenAI-compatible model server, including ModelDuck. It is one static page and a few modules: no build step, no framework, no backend, and no telemetry.",
+  "archive_origin": "projects/ChatDuck"
 }
